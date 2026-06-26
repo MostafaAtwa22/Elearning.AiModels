@@ -1,0 +1,1 @@
+{"status": "failed", "transcript": "", "summary": "", "error": "500: Speech transcription failed. Check SPEECH_KEY and SPEECH_REGION in Elearning.AiModels/.env", "relative_path": "lessons/videos/bf7841a1-980e-4894-b3c9-4c2001d7c80e.mp4"}
